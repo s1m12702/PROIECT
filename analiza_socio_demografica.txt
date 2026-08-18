@@ -1,0 +1,33 @@
+=== ANALIZA SOCIO-DEMOGRAFICĂ: CUMPĂRĂTORI VS RESTUL ===
+Trăsăturile de mai jos îi definesc cel mai bine pe cumpărătorii de asigurări pentru rulote:
+
+-> Low (income catholics)
+   Diferență medie: +1.0221
+
+-> MKOOPKLA (Purchasing power class)
+   Diferență medie: +0.8122
+
+-> Students (in apartments)
+   Diferență medie: +0.5794
+
+-> Stable (family)
+   Diferență medie: +0.5659
+
+-> MINKGEM (Average income)
+   Diferență medie: +0.5013
+
+-> Suburban (youth)
+   Diferență medie: +0.4936
+
+-> Couples (with teens 'Married with children')
+   Diferență medie: +0.4808
+
+-> Large (religous families)
+   Diferență medie: +0.4691
+
+-> Young (seniors in the city)
+   Diferență medie: +0.4614
+
+-> Mixed (seniors)
+   Diferență medie: +0.4583
+
